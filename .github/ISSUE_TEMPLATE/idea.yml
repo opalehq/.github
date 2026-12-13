@@ -1,0 +1,21 @@
+name: Idea
+description: Suggest a change or a new feature
+type: Feature
+labels: [needs triage]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: The need
+      description: What problem would it solve?
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes:
+      label: The proposal
+  - type: checkboxes
+    id: build
+    attributes:
+      label: Building it
+      options:
+        - label: I would like to build it myself
