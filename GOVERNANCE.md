@@ -17,9 +17,17 @@ Anyone. You can:
 The websites (sok-site, fret-site, opale-site) are an exception: they are changed by members only.
 To report a problem on a site, open an issue in its repository.
 
-A contribution is welcome even when it was not planned. For a large change, open an issue first so we
-can agree on the approach before you spend time on it. Issues labelled `good first issue` or
-`help wanted` are a good place to start.
+A contribution is welcome even when it was not planned, as long as it is discussed first:
+
+- Before you write code, comment on the issue (or open one) and wait for a member to answer, so we
+  can agree on the approach before you spend time on it.
+- An assigned issue is already taken. Issues labelled `good first issue` or `help wanted` are left
+  open for contributors; the others are usually planned by the team.
+- You are responsible for what you send, whatever tools you used: you understand it and can answer
+  questions about it.
+
+A pull request that was not discussed first, or that seems to come from an automated agent with no
+person following it, may be closed without a review.
 
 ### Member
 
